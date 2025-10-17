@@ -1,0 +1,8 @@
+# vim
+*.swp
+
+# python
+*.egg-info
+__pycache__
+
+.coverage
