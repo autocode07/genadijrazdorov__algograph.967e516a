@@ -6,7 +6,7 @@ __all__ = 'Lexer IF IS NOT ELIF ELSE ID LITERAL NEWLINE INDENT DEDENT IGNORE'.sp
 
 
 class IF(TOKEN):
-    regex = r'\bif\b'
+    regex = '\\bif\\b'
 
 
 class IS(TOKEN):
