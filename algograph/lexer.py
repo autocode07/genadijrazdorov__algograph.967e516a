@@ -51,6 +51,7 @@ class IGNORE(_VTOKEN):
 
 class Lexer:
     def __init__(self, doc):
+        """TODO: Implement this function"""
         self.doc = doc
 
     def newline(self, value):
